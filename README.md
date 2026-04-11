@@ -5,10 +5,10 @@ Problema
 Sistema de analítica bancaria enfocado en riesgo, fraude y retención.
 
 Objetivos
-Reducir riesgo de default
-Detectar fraude
-Identificar clientes en riesgo
-Dataset
+  Reducir riesgo de default
+  Detectar fraude
+  Identificar clientes en riesgo
+  Dataset
 
 Breve descripción de cada dataset usado.
 
